@@ -1,0 +1,10 @@
+Representational State Transfer(Rest)
+It defines set of constraints to be used for creating web services.
+Restful APIs  - API's who follow REST rules.
+Generally used for crud operations.
+For CRUD opns:
+    GET - retrieve resources
+    POST - submits new data to server
+    PUT - updates existing data
+    PATCH - update existing data partially
+    DELETE - removes data
